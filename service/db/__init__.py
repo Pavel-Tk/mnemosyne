@@ -1,0 +1,1 @@
+"""Database layer (Postgres + pgvector)."""

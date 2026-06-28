@@ -1,0 +1,7 @@
+name: mnemosyne
+version: 0.1.0
+description: "Mnemosyne — Bayesian-qualitative memory: evolving, uncertainty-aware representations of people, projects, companies, and concepts."
+pip_dependencies:
+  - httpx
+hooks:
+  - on_session_end
